@@ -1,0 +1,32 @@
+TASK 04 - VALIDATION EVIDENCE
+============================================================
+Executed: 2026-12-23 19:43:36.151626
+
+test_id: T01
+test_case: Normal input
+expected: Correct profit, margin, scenario and ranking
+observed: Profit=True, Ranking=True, Margin=True, Scenario=True
+pass_fail: PASS
+evidence: output/validation-evidence.txt
+
+------------------------------------------------------------
+test_id: T02
+test_case: Missing or empty input
+expected: Zero savings, profit and margin without error
+observed: Savings=0.0, Profit=0.0, Margin=0
+pass_fail: PASS
+evidence: output/validation-evidence.txt
+
+------------------------------------------------------------
+test_id: T03
+test_case: Constraint violation
+expected: Reject cost reduction above 100%
+observed: Reduction must be between 0 and 1
+pass_fail: PASS
+evidence: output/validation-evidence.txt
+
+------------------------------------------------------------
+
+Total tests: 3
+Passed: 3
+Failed: 0

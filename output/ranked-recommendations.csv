@@ -1,0 +1,4 @@
+rank,recommendation,target,assumption,profit_increase,profit_improvement_pct,baseline_margin_pct,estimated_margin_pct,margin_improvement_pp,priority
+1,Supplier cost reduction,Office,5% cost reduction,5697.75,2.33,34.99,35.81,0.81,High
+2,Regional pricing improvement,South,3% price increase,4272.0,1.75,34.99,35.39,0.39,Medium
+3,Product return reduction,Electronics,20% return reduction,1656.65,0.68,34.99,35.03,0.04,Low

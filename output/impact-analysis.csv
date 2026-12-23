@@ -1,0 +1,4 @@
+recommendation,target,assumption,revenue_increase,profit_increase,baseline_revenue,baseline_profit,baseline_margin_pct,estimated_revenue,estimated_profit,estimated_margin_pct,margin_improvement_pp,profit_improvement_pct
+Supplier cost reduction,Office,5% cost reduction,0.0,5697.75,699180.0,244662.88,34.99,699180.0,250360.63,35.81,0.81,2.33
+Regional pricing improvement,South,3% price increase,4272.0,4272.0,699180.0,244662.88,34.99,703452.0,248934.88,35.39,0.39,1.75
+Product return reduction,Electronics,20% return reduction,4018.0,1656.65,699180.0,244662.88,34.99,703198.0,246319.53,35.03,0.04,0.68

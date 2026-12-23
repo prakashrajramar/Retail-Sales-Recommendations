@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Correct profit, margin, scenario and ranking","Profit=True, Ranking=True, Margin=True, Scenario=True",PASS,output/validation-evidence.txt
+T02,Missing or empty input,"Zero savings, profit and margin without error","Savings=0.0, Profit=0.0, Margin=0",PASS,output/validation-evidence.txt
+T03,Constraint violation,Reject cost reduction above 100%,Reduction must be between 0 and 1,PASS,output/validation-evidence.txt
